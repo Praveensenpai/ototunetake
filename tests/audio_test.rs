@@ -23,6 +23,7 @@ fn test_audio_engine_decode_opus_ogg() {
 }
 
 #[test]
+#[ignore = "requires local Anki collection database and media directory"]
 fn test_audio_engine_decode_all_756_reviewed_anki_sentences() {
     let paths = AnkiScanner::locate_default_paths().expect("Must locate Anki paths");
     let sentences = AnkiScanner::scan_reviewed_sentences(&paths).expect("Must scan sentences");
