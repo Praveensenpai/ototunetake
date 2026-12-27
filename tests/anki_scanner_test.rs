@@ -1,6 +1,7 @@
 use ototunetake::infra::anki::AnkiScanner;
 
 #[test]
+#[ignore = "requires local Anki collection database and media directory"]
 fn test_anki_auto_discovery_and_scan() {
     let paths = AnkiScanner::locate_default_paths();
     assert!(
