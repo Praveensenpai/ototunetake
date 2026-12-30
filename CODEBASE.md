@@ -249,7 +249,7 @@ Entrypoint ──> CLI/Parser ──> Domain Logic ──> Infra/IO
 ### `src/lib.rs` (Role: general, Lines: 7)
 - **Responsibility**: Core general logic in src/lib.rs
 
-### `src/main.rs` (Role: general, Lines: 237)
+### `src/main.rs` (Role: general, Lines: 256)
 - **Responsibility**: Core general logic in src/main.rs
 - **Imports**: use clap :: Parser , use crossterm :: { event :: { self , DisableMouseCapture , EnableMouseCapture , Event } , execute , terminal :: { disable_raw_mode , enable_raw_mode , EnterAlternateScreen , LeaveAlternateScreen } , } , use ototunetake :: cli :: CliArgs , use ototunetake :: domain :: config :: { AppConfig , PlaybackPreset } , use ototunetake :: domain :: playlist :: PlaylistFilter , use ototunetake :: engine :: player :: ShadowPlayer , use ototunetake :: engine :: queue :: SentenceQueue , use ototunetake :: error :: { AppError , Result } , use ototunetake :: infra :: anki :: { AnkiPaths , AnkiScanner } , use ototunetake :: infra :: audio :: AudioEngine , use ototunetake :: infra :: storage :: { AppStorage , SessionState } , use ototunetake :: input , use ototunetake :: ui :: { self , UiState } , use ratatui :: { backend :: CrosstermBackend , Terminal } , use std :: collections :: HashSet , use std :: io , use std :: time :: Duration 
 
