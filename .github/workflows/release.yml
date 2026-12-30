@@ -45,6 +45,7 @@ jobs:
           mkdir -p dist
           cp target/release/ototunetake dist/
           tar -czvf ototunetake-linux-x86_64.tar.gz -C dist ototunetake
+          sha256sum ototunetake-linux-x86_64.tar.gz > ototunetake-linux-x86_64.tar.gz.sha256
 
       - name: Upload Release Artifact to GitHub Releases
         if: startsWith(github.ref, 'refs/tags/v')
@@ -52,6 +53,8 @@ jobs:
         with:
           name: "ototunetake ${{ github.ref_name }}"
           generate_release_notes: true
-          files: ototunetake-linux-x86_64.tar.gz
+          files: |
+            ototunetake-linux-x86_64.tar.gz
+            ototunetake-linux-x86_64.tar.gz.sha256
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
