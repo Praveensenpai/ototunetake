@@ -1,4 +1,4 @@
-# 🌸 ototunetake (音連影)
+# ototunetake (音連影)
 
 > **Dedicated Japanese Shadowing & Continuous Listening Player Powered Directly by Your Reviewed Anki Collection.**
 
@@ -47,7 +47,7 @@ It **never** regenerates, downloads, scrapes, or synthesizes audio. It discovers
 
 ---
 
-## 🎯 Why Ototunetake? (Anki vs Ototunetake)
+## Why Ototunetake? (Anki vs Ototunetake)
 
 | Traditional Anki Review | Ototunetake Shadowing Player |
 | :--- | :--- |
@@ -58,7 +58,7 @@ It **never** regenerates, downloads, scrapes, or synthesizes audio. It discovers
 
 ---
 
-## 🔁 The 3 Practice Modes
+## The 3 Practice Modes
 
 Switch between modes anytime by pressing **`m`** (or `Tab`):
 
@@ -77,7 +77,7 @@ Ideal for memory retrieval and verifying pronunciation:
 Native Audio (Listen) ──► Speaking Gap (Repeat Aloud) ──► Replay Check (Self-Correction) ──► Breathing Gap (1.0s) ──► Repeat N times ──► Auto-Advance
 ```
 1. **Listen**: Hear the sentence once from the native speaker.
-2. **Speaking Gap**: A full silence gap (sentence length, $\ge 2.5$s) where the gauge says `🗣 Your Turn (Echo)` to reproduce the sentence from memory.
+2. **Speaking Gap**: A full silence gap (sentence length, $\ge 2.5$s) where the gauge says ` Your Turn (Echo)` to reproduce the sentence from memory.
 3. **Replay Check**: Native audio plays once more to verify your recall and pitch against the speaker.
 4. **Breathing Gap**: 1.0s pause before the next repetition or card.
 
@@ -90,7 +90,7 @@ Ideal for background immersion, passive listening, walking, or resting your voic
 
 ---
 
-## 🎛️ Interactive Controls & Shortcuts
+## Interactive Controls & Shortcuts
 
 The on-screen player card and footer show your live settings at a glance:
 
@@ -99,7 +99,7 @@ The on-screen player card and footer show your live settings at a glance:
 - **Breathing & Rest Gaps (`[` and `]`)**:
   Press `[` to decrease or `]` to increase the active breathing/rest gap by `0.2s` on the fly.
 - **Card Complete Break (Automatic)**:
-  After completing all configured repetitions of a card, a 2.0s gold status break (`🎉 Card Complete`) provides cognitive reset before loading the next card.
+  After completing all configured repetitions of a card, a 2.0s gold status break (` Card Complete`) provides cognitive reset before loading the next card.
 - **Auto-Advance Toggle (`a`)**:
   - When **ON**, the player automatically transitions to the next sentence when repetitions finish.
   - When **OFF**, the player pauses after the current sentence so you can practice at your own pace.
@@ -114,39 +114,39 @@ The on-screen player card and footer show your live settings at a glance:
 
 ---
 
-## ⚡ Features
+## Features
 
-### 🎧 Audio & Playback
-- 🗣️ **Structured Shadowing Loop**: Reference Audio $\longrightarrow$ Configurable Silence Gap $\longrightarrow$ Reference Replay $\longrightarrow$ Repetition Loop $\longrightarrow$ Auto-Advance.
-- 🎵 **Opus & OGG Fallback Engine**: Probes exact audio durations via `ffprobe` and decodes Anki's `.ogg` Opus audio streams losslessly via native streaming FLAC fallback.
-- 🔀 **Shuffle & Navigation**: Jump between sentences (`n`/`p`), replay anytime (`r`), and shuffle queue (`s`).
+### Audio & Playback
+- **Structured Shadowing Loop**: Reference Audio $\longrightarrow$ Configurable Silence Gap $\longrightarrow$ Reference Replay $\longrightarrow$ Repetition Loop $\longrightarrow$ Auto-Advance.
+- **Opus & OGG Fallback Engine**: Probes exact audio durations via `ffprobe` and decodes Anki's `.ogg` Opus audio streams losslessly via native streaming FLAC fallback.
+- **Shuffle & Navigation**: Jump between sentences (`n`/`p`), replay anytime (`r`), and shuffle queue (`s`).
 
-### 📦 Seamless Anki Integration
-- 🛡️ **Zero-Mutation Read-Only**: Connects to `collection.anki2` strictly in read-only mode (`?mode=ro`). Does not alter ease, intervals, card states, or templates.
-- 🔍 **Dynamic Schema Introspection**: Handles custom SQLite collations (`unicase`), auto-detects sentence text vs vocab fields, and resolves `[sound:...]` paths in `collection.media/`.
-- 🏷️ **Smart Playlists**: Filter instantly by learning status, deck, or tag.
+### Seamless Anki Integration
+- **Zero-Mutation Read-Only**: Connects to `collection.anki2` strictly in read-only mode (`?mode=ro`). Does not alter ease, intervals, card states, or templates.
+- **Dynamic Schema Introspection**: Handles custom SQLite collations (`unicase`), auto-detects sentence text vs vocab fields, and resolves `[sound:...]` paths in `collection.media/`.
+- **Smart Playlists**: Filter instantly by learning status, deck, or tag.
 
-### 📊 Practice Stats & State Persistence
-- 💾 **Session Resume**: Automatically saves active playlist, queue position, volume, and shuffle preference to `~/.config/ototunetake/session.json`.
-- 📈 **Application-Level Stats**: Tracks sentences shadowed, daily repetition totals, and cumulative listening hours in `~/.config/ototunetake/stats.json` without modifying Anki history.
+### Practice Stats & State Persistence
+- **Session Resume**: Automatically saves active playlist, queue position, volume, and shuffle preference to `~/.config/ototunetake/session.json`.
+- **Application-Level Stats**: Tracks sentences shadowed, daily repetition totals, and cumulative listening hours in `~/.config/ototunetake/stats.json` without modifying Anki history.
 
 ---
 
-## 🚀 Installation
+## Installation
 
-### 🪄 One-Liner (Recommended)
+### One-Liner (Recommended)
 
 ```bash
 curl -sSL https://raw.githubusercontent.com/Praveensenpai/ototunetake/main/install.sh | bash
 ```
 
-### 📦 Cargo Install
+### Cargo Install
 
 ```bash
 cargo install --path . --root ~/.local
 ```
 
-### 🛠️ Building From Source
+### Building From Source
 
 ```bash
 git clone https://github.com/Praveensenpai/ototunetake.git
@@ -157,7 +157,7 @@ install -m 755 target/release/ototunetake ~/.local/bin/ototunetake
 
 ---
 
-## ⌨️ Complete Keybindings
+## Complete Keybindings
 
 | Key | Action |
 | :--- | :--- |
@@ -180,7 +180,7 @@ install -m 755 target/release/ototunetake ~/.local/bin/ototunetake
 
 ---
 
-## 📖 CLI Options
+## CLI Options
 
 ```bash
 # Launch player with auto-discovered Anki collection
@@ -204,6 +204,6 @@ ototunetake -c ~/.local/share/Anki2/User\ 1/collection.anki2 -m ~/.local/share/A
 
 ---
 
-## 📄 License
+## License
 
 MIT License © [Praveen Senpai](https://github.com/Praveensenpai)
